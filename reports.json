@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-11-30",
+    "title": "科技与存储芯片领衔月末收官两连阳，宽度背离显现",
+    "url": "reports/2026-11-30.html",
+    "market": {
+      "QQQ": {
+        "date": "2026-11-30",
+        "close": 658.15,
+        "pct": 1.1,
+        "previousRawClose": 650.99,
+        "low": 653.39,
+        "high": 661.76,
+        "volume": 50295996
+      },
+      "SPY": {
+        "date": "2026-11-30",
+        "close": 732.92,
+        "pct": 0.632,
+        "previousRawClose": 728.32,
+        "low": 728.84,
+        "high": 735.73,
+        "volume": 14201899
+      },
+      "^VIX": {
+        "date": "2026-11-30",
+        "close": 21.96,
+        "pct": -7.77,
+        "previousRawClose": 23.81,
+        "low": 21.49,
+        "high": 24.08,
+        "volume": 0
+      }
+    }
+  },
+  {
     "date": "2026-11-27",
     "title": "黑五半日市科技半导体领衔大涨，标普创去年4月以来最佳单周",
     "url": "reports/2026-11-27.html",
