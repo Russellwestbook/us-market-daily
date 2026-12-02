@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-01",
+    "title": "芯片狂飙推升三连阳，10Y 美债破 5% 与高油价未能阻挡",
+    "url": "reports/2026-12-01.html",
+    "market": {
+      "QQQ": {
+        "date": "2026-12-01",
+        "close": 670.01,
+        "pct": 1.802,
+        "previousRawClose": 658.15,
+        "low": 659.5,
+        "high": 671.01,
+        "volume": 49880385
+      },
+      "SPY": {
+        "date": "2026-12-01",
+        "close": 739.05,
+        "pct": 0.836,
+        "previousRawClose": 732.92,
+        "low": 733.44,
+        "high": 740.24,
+        "volume": 8902192
+      },
+      "^VIX": {
+        "date": "2026-12-01",
+        "close": 19.26,
+        "pct": -12.295,
+        "previousRawClose": 21.96,
+        "low": 19.1,
+        "high": 21.41,
+        "volume": 0
+      }
+    }
+  },
+  {
     "date": "2026-11-30",
     "title": "科技与存储芯片领衔月末收官两连阳，宽度背离显现",
     "url": "reports/2026-11-30.html",
