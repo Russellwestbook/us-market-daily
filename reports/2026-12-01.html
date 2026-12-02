@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>美股收盘日报｜2026-12-01</title>
+<style>
+:root{
+  --paper:#fff4dd; --card:#fffdf7; --ink:#29231d; --muted:#716657;
+  --line:#e0d4bc; --accent:#c34420; --orange:#f1663e; --sun:#ffda64;
+  --mint:#d6edc5; --sky:#d4e9f9; --rose:#f5d4cf;
+  --positive:#22613b; --negative:#a52e2a;
+  --mono:"Cascadia Code","Consolas",ui-monospace,monospace;
+  --display:"Arial Rounded MT Bold","Trebuchet MS","Microsoft YaHei",system-ui,sans-serif;
+  font-family:"Segoe UI","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink); background:var(--paper); font-synthesis:none;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:86px}
+body{margin:0;line-height:1.75;-webkit-font-smoothing:antialiased;background:var(--paper);color:var(--ink)}
+main{max-width:1060px;margin:0 auto;padding:30px 34px 64px}
+a{color:var(--accent);text-underline-offset:4px;text-decoration-color:#e7a48c;overflow-wrap:anywhere}
+a:hover{text-decoration-color:var(--accent)}
+::selection{background:var(--sun);color:var(--ink)}
+.site-brand{display:inline-flex;align-items:baseline;gap:9px;color:var(--ink);font:900 28px/1.2 var(--display);letter-spacing:-.05em;text-decoration:none;margin-bottom:24px}
+.site-brand span{color:var(--accent)}
+header{position:relative;border-top:2px solid var(--ink);padding:34px 215px 30px 0;min-height:240px}
+.eyebrow{font:700 12px/1.6 var(--mono);letter-spacing:.06em;color:var(--muted)}
+h1{font:900 clamp(30px,4.2vw,48px)/1.25 var(--display);letter-spacing:-.04em;margin:14px 0 16px}
+h1 span{color:var(--accent)}
+.deck{font-size:17px;line-height:1.75;color:#5e5144;margin:0 0 14px}
+.meta{font-size:12px;line-height:1.8;color:var(--muted)}
+.date-card{position:absolute;right:6px;top:38px;width:165px;background:var(--card);border:2px solid var(--ink);border-radius:12px;box-shadow:5px 5px 0 var(--ink);text-align:center;transform:rotate(2deg);display:flex;flex-direction:column}
+.date-card:before,.date-card:after{content:"";position:absolute;top:-12px;width:10px;height:24px;border:2px solid var(--ink);border-radius:6px;background:var(--paper)}
+.date-card:before{left:23px}.date-card:after{right:23px}
+.date-card small{border-bottom:2px dashed var(--ink);border-radius:10px 10px 0 0;background:var(--sun);padding:16px 7px 9px;font:700 10px/1.4 var(--mono)}
+.date-card .calendar-year{font:600 12px var(--mono);letter-spacing:.12em;color:var(--muted);padding-top:12px}
+.date-card strong{font:900 46px/1.3 var(--display);letter-spacing:-.05em;font-variant-numeric:tabular-nums}
+.date-card .calendar-caption{font-size:11px;color:var(--muted);padding:0 5px 14px}
+main > section{background:var(--card);border:2px solid var(--ink);border-radius:14px;box-shadow:4px 4px 0 var(--ink);padding:24px 28px;margin:22px 0}
+h2{font:800 22px/1.35 var(--display);margin:0 0 14px;padding-bottom:10px;border-bottom:2px dashed var(--line);color:var(--ink)}
+h3{font:700 16px/1.4 var(--display);margin:18px 0 8px;color:var(--ink)}
+p{margin:0 0 12px;color:#3d342b}
+ul,ol{margin:8px 0 14px;padding-left:22px;color:#3d342b}
+li{margin-bottom:7px}
+.callout{background:#fff8e8;border:2px solid var(--ink);border-left:6px solid var(--accent);border-radius:10px;padding:14px 18px;margin:12px 0 16px;font-weight:600;color:var(--ink)}
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:14px 0}
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:14px 0}
+.mini-card{background:var(--paper);border:1.5px solid var(--ink);border-radius:10px;padding:12px 14px}
+.mini-card .k{font:700 12px var(--mono);color:var(--muted)}
+.mini-card .v{font:800 22px var(--mono);margin:4px 0}
+.table-wrap{width:100%;overflow-x:auto;margin:12px 0 16px}
+table{width:100%;border-collapse:collapse;font-size:14px;background:var(--card)}
+th{background:var(--sun);color:var(--ink);font:700 12px/1.4 var(--mono);text-align:left;padding:9px 10px;border:1.5px solid var(--ink);white-space:nowrap}
+td{padding:9px 10px;border:1.5px solid var(--line);vertical-align:top;color:#3d342b}
+tr:nth-child(even) td{background:#fffaf0}
+.num{text-align:right;font-family:var(--mono);white-space:nowrap}
+.pos{color:var(--positive);font-weight:700}
+.neg{color:var(--negative);font-weight:700}
+.pill{display:inline-block;padding:2px 8px;border-radius:999px;font:700 12px var(--mono);border:1.5px solid var(--ink);white-space:nowrap}
+.pill-up{background:var(--mint);color:var(--positive)}
+.pill-dn{background:var(--rose);color:var(--negative)}
+.pill-mid{background:var(--sky);color:var(--ink)}
+.pill-warn{background:var(--sun);color:var(--ink)}
+.chart{margin:16px 0;padding:14px;background:var(--paper);border:1.5px solid var(--ink);border-radius:12px;overflow-x:auto}
+.chart-title{font:700 15px/1.4 var(--display);margin:0 0 10px;color:var(--ink)}
+.chart-cap{font-size:12px;color:var(--muted);margin-top:8px}
+@media (max-width:780px){
+  main{padding:18px 16px 48px}
+  header{padding:24px 0 20px;min-height:auto}
+  .date-card{position:static;margin:16px 0 0;transform:none}
+  .grid-2,.grid-3{grid-template-columns:1fr}
+  main > section{padding:18px 16px}
+}
+</style>
+</head>
+<body>
+<main>
+  <a class="site-brand" href="../">QQQ<span>&amp;</span>SPY</a>
+  <header>
+    <p class="eyebrow">MARKET JOURNAL · 美股收盘日报 · 15 模块完整版</p>
+    <h1>芯片狂飙推升<span>三连阳</span>，10Y 美债破 5% 与高油价未能阻挡</h1>
+    <p class="deck">2026 年 12 月 1 日（周二）美股迎来 12 月开门红。尽管霍尔木兹海峡水雷袭击推高原油近 5%、10 年期美债收益率跃升至 5.05%（自 11 月 20 日以来首次重返 5% 上方），但半导体（SOXX +4.95%、SMH +3.99%）与纳斯达克 100（QQQ +1.80%）强势冲高，标普 500 站上 7,404 点录得三连阳，VIX 暴跌逾 12% 跌破 20 关口；盘后 MRVL 与 OKTA 财报指引引发获利回吐。</p>
+    <p class="meta">交易日：2026-12-01（美东常规盘 16:00 收盘）｜发布时间：2026-12-02 北京时间｜数据来源：Google Finance、CappNotes、BLS、Trading Economics、Indeed Hiring Lab、Investing.com、StockAnalysis 等</p>
+    <div class="date-card">
+      <small>THE CLOSING EDITION</small>
+      <span class="calendar-year">2026</span>
+      <strong>12.01</strong>
+      <span class="calendar-caption">美东 · 12月开门红</span>
+    </div>
+  </header>
+
+  <section id="sec-0">
+    <h2>0. 今日一句话总结</h2>
+    <div class="callout">今日市场状态：算力半导体与工业领衔“无视高利率”强势三连阳，VIX 跌破 20 确认短线恐慌出清，但盘后 MRVL 与 OKTA 财报“业绩超预期却遭抛售”提示高估值兑现门槛依然苛刻。</div>
+    <p>12 月首个交易日，美股顶住中东能源冲突与美债收益率飙升的双重压力高歌猛进：<strong>纳斯达克综合指数</strong>涨 <strong>+1.31%</strong> 报 24,800.05 点，<strong>QQQ</strong> 大涨 <strong>+1.80%</strong> 报 $670.01，<strong>标普 500</strong> 收涨 <strong>+0.81%</strong> 报 7,404.20 点（实现三连阳并突破 200 日均线压制），<strong>道指</strong>收涨 <strong>+0.22%</strong> 报 50,935.33 点（<a href="https://cappnotes.substack.com/p/closing-look-tuesday-december-1-2026" target="_blank" rel="noopener">CappNotes</a>、<a href="https://www.kare11.com/article/syndication/associatedpress/how-major-us-stock-indexes-fared-tuesday-1212026/616-f7915740-2f6c-4d40-93e6-4694edf8fca9" target="_blank" rel="noopener">AP News</a>）。</p>
+    <p>半导体成为全场绝对发动机，<strong>SOXX（+4.95%）</strong>与 <strong>SMH（+3.99%）</strong>大幅跑赢大盘，液冷龙头 Vertiv（+7.94%）、Palantir（+7.22%）与 Micron（+5.96%）联袂走高；同时 <strong>VIX 恐慌指数骤降 -12.30% 至 19.26</strong>，自本轮波动以来首次有效回到 20 下方。不过，盘后软件股 Okta（-8.81%）与芯片股 Marvell（-5.31%）双双出现“Q3 营收/EPS 超预期但股价回落”，拖累纳指期货与 SMH 盘后小幅回吐。</p>
+  </section>
+
+  <section id="sec-1">
+    <h2>1. 大盘表现总览</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>指数 / ETF</th><th class="num">收盘点位</th><th class="num">涨跌幅</th><th class="num">日内低点 / 高点</th><th>技术与成交状态</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>S&amp;P 500 (.INX)</strong></td><td class="num">7,404.20</td><td class="num pos">+0.81%</td><td class="num">7,350.23 / 7,417.36</td><td>三连阳站稳 7,400 点，成交 33.86 亿股；SPY 收 $739.05（+0.84%），成交 890 万股，盘后 $738.60</td></tr>
+          <tr><td><strong>Nasdaq Composite</strong></td><td class="num">24,800.05</td><td class="num pos">+1.31%</td><td class="num">24,491.31 / 24,841.78</td><td>放量重返 24,800 点关口，成交 82.17 亿股</td></tr>
+          <tr><td><strong>QQQ (Nasdaq 100 ETF)</strong></td><td class="num">$670.01</td><td class="num pos">+1.80%</td><td class="num">$659.50 / $671.01</td><td>显著跑赢纳指与标普，成交 4,988 万股；盘后受 MRVL/OKTA 拖累小幅回落至 $668.60</td></tr>
+          <tr><td><strong>Dow Jones (.DJI)</strong></td><td class="num">50,935.33</td><td class="num pos">+0.22%</td><td class="num">50,703.33 / 51,070.89</td><td>微软（-2.41%）与医疗板块拖累蓝筹，盘中再触 51,070 点后小幅收敛</td></tr>
+          <tr><td><strong>Russell 2000 / IWM</strong></td><td class="num">2,766.06 / $275.52</td><td class="num pos">+0.54% / +0.70%</td><td class="num">$272.35 / $276.62</td><td>小盘股同步走强并创近期高点，IWM 成交 463 万股</td></tr>
+          <tr><td><strong>SOXX / SMH 半导体</strong></td><td class="num">$144.86 / $467.13</td><td class="num pos">+4.95% / +3.99%</td><td class="num">$454.01 / $469.38</td><td>芯片板块单日爆发三连阳，SMH 成交 951 万股、SOXX 成交 4,183 万股；盘后 SMH 回吐至 $463.20</td></tr>
+          <tr><td><strong>CBOE VIX</strong></td><td class="num">19.26</td><td class="num pos">-12.30%</td><td class="num">19.10 / 21.41</td><td>单日急跌 2.70 点并正式跌破 20 心理防线，市场避险溢价大幅压缩</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="chart">
+      <div class="chart-title">12 月 1 日盘中走势：SMH 与 QQQ 单边拉升领跑，标普稳步突破 7,400，道指尾盘翻红</div>
+      <svg viewBox="0 0 700 360" width="100%" role="img" aria-label="2026-12-01美股主要指数与ETF盘中走势">
+        <line x1="66" y1="30" x2="556" y2="30" stroke="#e0d4bc" stroke-width="1"/>
+        <line x1="66" y1="75" x2="556" y2="75" stroke="#e0d4bc" stroke-width="1"/>
+        <line x1="66" y1="120" x2="556" y2="120" stroke="#e0d4bc" stroke-width="1"/>
+        <line x1="66" y1="165" x2="556" y2="165" stroke="#e0d4bc" stroke-width="1"/>
+        <line x1="66" y1="210" x2="556" y2="210" stroke="#e0d4bc" stroke-width="1"/>
+        <line x1="66" y1="255" x2="556" y2="255" stroke="#716657" stroke-width="1.4" stroke-dasharray="4,3"/>
+        <line x1="66" y1="300" x2="556" y2="300" stroke="#e0d4bc" stroke-width="1"/>
+        <text x="56" y="34" text-anchor="end" font-family="Consolas,monospace" font-size="12.5" fill="#716657">+5.0%</text>
+        <text x="56" y="79" text-anchor="end" font-family="Consolas,monospace" font-size="12.5" fill="#716657">+4.0%</text>
+        <text x="56" y="124" text-anchor="end" font-family="Consolas,monospace" font-size="12.5" fill="#716657">+3.0%</text>
+        <text x="56" y="169" text-anchor="end" font-family="Consolas,monospace" font-size="12.5" fill="#716657">+2.0%</text>
+        <text x="56" y="214" text-anchor="end" font-family="Consolas,monospace" font-size="12.5" fill="#716657">+1.0%</text>
+        <text x="56" y="259" text-anchor="end" font-family="Consolas,monospace" font-size="12.5" font-weight="700" fill="#29231d">0.0%</text>
+        <text x="56" y="304" text-anchor="end" font-family="Consolas,monospace" font-size="12.5" fill="#716657">-1.0%</text>
+        <text x="66" y="336" text-anchor="middle" font-family="Consolas,monospace" font-size="12.5" fill="#716657">09:35</text>
+        <text x="148" y="336" text-anchor="middle" font-family="Consolas,monospace" font-size="12.5" fill="#716657">10:30</text>
+        <text x="230" y="336" text-anchor="middle" font-family="Consolas,monospace" font-size="12.5" fill="#716657">11:45</text>
+        <text x="328" y="336" text-anchor="middle" font-family="Consolas,monospace" font-size="12.5" fill="#716657">13:15</text>
+        <text x="426" y="336" text-anchor="middle" font-family="Consolas,monospace" font-size="12.5" fill="#716657">14:45</text>
+        <text x="556" y="336" text-anchor="middle" font-family="Consolas,monospace" font-size="12.5" fill="#716657">16:00 ET</text>
+        <polyline fill="none" stroke="#c34420" stroke-width="2.6" points="66,158 148,185 230,130 328,96 426,70 510,58 556,75"/>
+        <polyline fill="none" stroke="#f1663e" stroke-width="2.2" points="66,233 148,242 230,214 328,195 426,178 510,168 556,174"/>
+        <polyline fill="none" stroke="#22613b" stroke-width="2.2" points="66,240 148,250 230,235 328,224 426,216 510,211 556,218"/>
+        <polyline fill="none" stroke="#716657" stroke-width="2" stroke-dasharray="5,3" points="66,242 148,260 230,248 328,239 426,232 510,230 556,237"/>
+        <polyline fill="none" stroke="#29231d" stroke-width="2" points="66,260 148,266 230,256 328,247 426,241 510,236 556,245"/>
+        <circle cx="556" cy="75" r="3.5" fill="#c34420"/><text x="565" y="79" font-size="12.5" font-weight="700" fill="#c34420">SMH +3.99%</text>
+        <circle cx="556" cy="174" r="3.2" fill="#f1663e"/><text x="565" y="178" font-size="12.5" font-weight="700" fill="#f1663e">QQQ +1.80%</text>
+        <circle cx="556" cy="218" r="3.2" fill="#22613b"/><text x="565" y="222" font-size="12.5" font-weight="700" fill="#22613b">标普500 +0.81%</text>
+        <circle cx="556" cy="237" r="3" fill="#716657"/><text x="565" y="241" font-size="12.5" fill="#716657">等权RSP +0.41%</text>
+        <circle cx="556" cy="245" r="3" fill="#29231d"/><text x="565" y="254" font-size="12.5" fill="#29231d">道指 +0.22%</text>
+      </svg>
+      <div class="chart-cap">单位：相对 11 月 30 日收盘涨跌幅（%）。数据来源：Google Finance 2026-12-01 盘中快照与收盘数据。</div>
+    </div>
+  </section>
+
+  <section id="sec-2">
+    <h2>2. 盘中走势复盘与核心归因</h2>
+    <ul>
+      <li><strong>早盘数据落地后温和震荡（09:30–10:30 ET）：</strong>开盘前中东航运水雷袭击消息推高原油近 5%，10:00 ET 公布的 11 月 ISM 制造业 PMI（55.4）与 10 月 JOLTS 职位空缺（773.9 万）均强于预期，推动 10 年期美债收益率突破 5.00% 冲至 5.05%。标普早盘回踩 7,350.23（即 200 日均线附近）后获买盘承接。</li>
+      <li><strong>午盘半导体全面爆发（11:00–14:45 ET）：</strong>黄仁勋赴众议院听证未触发更严厉突发禁令，叠加英伟达与 Cerebras 宣布 AI 推理合作，NVDA、AVGO、MU、MRVL 集体放量上冲，SMH 盘中最高大涨 +4.49% 至 $469.38，带动标普顺利站上 7,400 点、QQQ 突破 $670。</li>
+      <li><strong>尾盘高位稳守与盘后财报波动（15:00–19:15 ET）：</strong>标普最终收报 7,404.20 点实现三连阳；但 16:00 盘后 MRVL 与 OKTA 财报相继出炉，虽业绩超预期却因高预期获利盘或 Q4 指引偏谨慎遭遇抛压（MRVL 盘后 -5.31%、OKTA -8.81%），令纳指期货与芯片 ETF 盘后略有降温。</li>
+    </ul>
+    <p><strong>核心归因：</strong>周二行情属于<strong>“AI 算力景气度压倒 5% 美债利率压力 + 恐慌情绪（VIX&lt;20）快速退潮”</strong>的进攻型修复行情。</p>
+  </section>
+
+  <section id="sec-3">
+    <h2>3. 宏观环境（美债、Fed 预期、大宗汇率与经济数据）</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>宏观项目 / 经济数据</th><th class="num">最新水平 / 实际值</th><th class="num">日变化 / 预期</th><th>市场解读</th></tr></thead>
+        <tbody>
+          <tr><td><strong>2Y 美债收益率</strong></td><td class="num">4.84%</td><td class="num neg">+10 bps (+2.1%)</td><td>强经济数据强化短端紧缩定价（<a href="https://cappnotes.substack.com/p/closing-look-tuesday-december-1-2026" target="_blank" rel="noopener">CappNotes</a>）</td></tr>
+          <tr><td><strong>10Y 美债收益率</strong></td><td class="num">5.05%</td><td class="num neg">+12 bps (+2.4%)</td><td>自 11 月 20 日以来首次重返 5.0% 上方，创 9 月 23 日以来最大单日跳升（<a href="https://cappnotes.substack.com/p/closing-look-tuesday-december-1-2026" target="_blank" rel="noopener">CappNotes</a>）</td></tr>
+          <tr><td><strong>30Y 美债收益率</strong></td><td class="num">5.41%</td><td class="num neg">+11 bps (+1.9%)</td><td>创 5 月 15 日以来最大单日涨幅，2Y–10Y 利差收窄至约 +21 bps（<a href="https://cappnotes.substack.com/p/closing-look-tuesday-december-1-2026" target="_blank" rel="noopener">CappNotes</a>）</td></tr>
+          <tr><td><strong>CME FedWatch（12 月 9 日）</strong></td><td class="num">约 96.4% 加息概率</td><td class="num">Fed 缄默期</td><td>市场对下周 FOMC 会议鹰派定价进一步夯实（<a href="https://www.mitrade.com/insights/commodity-analysis/gold/gold-slides-fed-hike-hormuz-stanchart" target="_blank" rel="noopener">Mitrade</a>）</td></tr>
+          <tr><td><strong>美元指数 DXY</strong></td><td class="num">~104.38</td><td class="num neg">走强</td><td>欧元兑美元触及 19 个月新低，高美债收益率支撑美元强势（<a href="https://www.schwab.com/learn/story/stock-market-update-open" target="_blank" rel="noopener">Charles Schwab</a>、<a href="https://fxpro.news/market-overview/oil-turns-a-blind-eye-to-geopolitics/" target="_blank" rel="noopener">FxPro</a>）</td></tr>
+          <tr><td><strong>WTI / Brent 原油</strong></td><td class="num">$86.41 / $94.79</td><td class="num neg">+4.87% / +4.81%</td><td>霍尔木兹海峡附近油轮遇水雷袭击及胡塞武装袭击沙特能源设施引发供应担忧（<a href="https://cappnotes.substack.com/p/closing-look-tuesday-december-1-2026" target="_blank" rel="noopener">CappNotes</a>）</td></tr>
+          <tr><td><strong>黄金 / 白银期货</strong></td><td class="num">$3,600.40 / $42.80</td><td class="num neg">-1.03% / -0.28%</td><td>美债收益率破 5% 与强势美元压制贵金属避险买盘（<a href="https://cappnotes.substack.com/p/closing-look-tuesday-december-1-2026" target="_blank" rel="noopener">CappNotes</a>）</td></tr>
+          <tr><td><strong>比特币 / 以太坊</strong></td><td class="num">$59,746 / $1,662</td><td class="num">窄幅企稳</td><td>随风险偏好微幅回暖，BTC 仍围绕 $60,000 下沿震荡</td></tr>
+          <tr><td><strong>11 月 ISM 制造业 PMI</strong></td><td class="num">55.4</td><td class="num">预期 55.0 / 前值 55.5</td><td>新订单与就业分项加速扩张，物价支付指数回落 5 点；企业主要抱怨关税与中东局势推高成本（<a href="https://tradingeconomics.com/united-states/business-confidence/news/605984" target="_blank" rel="noopener">Trading Economics</a>）</td></tr>
+          <tr><td><strong>10 月 JOLTS 职位空缺</strong></td><td class="num">773.9 万</td><td class="num">前值 750 万</td><td>创两年新高，较前月增加约 21.4 万；离职率 2.1%、招聘率 3.4%、裁员率维持 1.0% 低位（<a href="https://www.bls.gov/news.release/jolts.nr0.htm" target="_blank" rel="noopener">BLS</a>、<a href="https://hiringlab.indeed.com/2026/12/01/october-2026-jolts-report/" target="_blank" rel="noopener">Indeed Hiring Lab</a>）</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="sec-4">
+    <h2>4. 板块表现（标普 500 十一个板块）</h2>
+    <div class="chart">
+      <div class="chart-title">11 大板块六涨五跌：科技（+2.28%）与工业（+1.84%）领涨，医疗保健（-1.37%）领跌</div>
+      <svg viewBox="0 0 700 440" width="100%" role="img" aria-label="2026-12-01标普500十一个板块涨跌幅">
+        <line x1="330" y1="14" x2="330" y2="404" stroke="#29231d" stroke-width="1.6"/>
+        <line x1="230" y1="14" x2="230" y2="404" stroke="#e0d4bc" stroke-width="1" stroke-dasharray="3,3"/>
+        <line x1="130" y1="14" x2="130" y2="404" stroke="#e0d4bc" stroke-width="1" stroke-dasharray="3,3"/>
+        <line x1="430" y1="14" x2="430" y2="404" stroke="#e0d4bc" stroke-width="1" stroke-dasharray="3,3"/>
+        <line x1="530" y1="14" x2="530" y2="404" stroke="#e0d4bc" stroke-width="1" stroke-dasharray="3,3"/>
+        <text x="130" y="426" text-anchor="middle" font-family="Consolas,monospace" font-size="12.5" fill="#716657">-2.0%</text>
+        <text x="230" y="426" text-anchor="middle" font-family="Consolas,monospace" font-size="12.5" fill="#716657">-1.0%</text>
+        <text x="330" y="426" text-anchor="middle" font-family="Consolas,monospace" font-size="12.5" font-weight="700" fill="#29231d">0.0%</text>
+        <text x="430" y="426" text-anchor="middle" font-family="Consolas,monospace" font-size="12.5" fill="#716657">+1.0%</text>
+        <text x="530" y="426" text-anchor="middle" font-family="Consolas,monospace" font-size="12.5" fill="#716657">+2.0%</text>
+        <text x="116" y="38" text-anchor="end" font-size="13.5" font-weight="700" fill="#29231d">信息技术 XLK</text>
+        <rect x="330" y="22" width="228" height="22" rx="4" fill="#22613b"/><text x="566" y="38" font-family="Consolas,monospace" font-size="13.5" font-weight="700" fill="#22613b">+2.28%</text>
+        <text x="116" y="72" text-anchor="end" font-size="13.5" font-weight="700" fill="#29231d">工业 XLI</text>
+        <rect x="330" y="56" width="184" height="22" rx="4" fill="#22613b" opacity="0.90"/><text x="522" y="72" font-family="Consolas,monospace" font-size="13.5" fill="#22613b">+1.84%</text>
+        <text x="116" y="106" text-anchor="end" font-size="13.5" fill="#3d342b">通信服务 XLC</text>
+        <rect x="330" y="90" width="149" height="22" rx="4" fill="#22613b" opacity="0.82"/><text x="487" y="106" font-family="Consolas,monospace" font-size="13.5" fill="#22613b">+1.49%</text>
+        <text x="116" y="140" text-anchor="end" font-size="13.5" fill="#3d342b">能源 XLE</text>
+        <rect x="330" y="124" width="140" height="22" rx="4" fill="#22613b" opacity="0.78"/><text x="478" y="140" font-family="Consolas,monospace" font-size="13.5" fill="#22613b">+1.40%</text>
+        <text x="116" y="174" text-anchor="end" font-size="13.5" fill="#3d342b">可选消费 XLY</text>
+        <rect x="330" y="158" width="93" height="22" rx="4" fill="#22613b" opacity="0.70"/><text x="431" y="174" font-family="Consolas,monospace" font-size="13.5" fill="#22613b">+0.93%</text>
+        <text x="116" y="208" text-anchor="end" font-size="13.5" fill="#3d342b">公用事业 XLU</text>
+        <rect x="330" y="192" width="76" height="22" rx="4" fill="#22613b" opacity="0.62"/><text x="414" y="208" font-family="Consolas,monospace" font-size="13.5" fill="#22613b">+0.76%</text>
+        <text x="116" y="242" text-anchor="end" font-size="13.5" fill="#3d342b">金融 XLF</text>
+        <rect x="325" y="226" width="5" height="22" rx="2" fill="#a52e2a" opacity="0.55"/><text x="317" y="242" text-anchor="end" font-family="Consolas,monospace" font-size="13.5" fill="#a52e2a">-0.05%</text>
+        <text x="116" y="276" text-anchor="end" font-size="13.5" fill="#3d342b">材料 XLB</text>
+        <rect x="303" y="260" width="27" height="22" rx="4" fill="#a52e2a" opacity="0.65"/><text x="295" y="276" text-anchor="end" font-family="Consolas,monospace" font-size="13.5" fill="#a52e2a">-0.27%</text>
+        <text x="116" y="310" text-anchor="end" font-size="13.5" fill="#3d342b">房地产 XLRE</text>
+        <rect x="300" y="294" width="30" height="22" rx="4" fill="#a52e2a" opacity="0.70"/><text x="292" y="310" text-anchor="end" font-family="Consolas,monospace" font-size="13.5" fill="#a52e2a">-0.30%</text>
+        <text x="116" y="344" text-anchor="end" font-size="13.5" fill="#3d342b">必需消费 XLP</text>
+        <rect x="254" y="328" width="76" height="22" rx="4" fill="#a52e2a" opacity="0.82"/><text x="246" y="344" text-anchor="end" font-family="Consolas,monospace" font-size="13.5" fill="#a52e2a">-0.76%</text>
+        <text x="116" y="378" text-anchor="end" font-size="13.5" font-weight="700" fill="#29231d">医疗保健 XLV</text>
+        <rect x="193" y="362" width="137" height="22" rx="4" fill="#a52e2a"/><text x="338" y="378" font-family="Consolas,monospace" font-size="13.5" font-weight="700" fill="#a52e2a">-1.37%</text>
+      </svg>
+      <div class="chart-cap">数据来源：Google Finance 2026-12-01 16:00 ET 收盘。科技（+2.28%）与工业（+1.84%）领涨，防御板块医疗（-1.37%）与必需消费（-0.76%）继续失血。</div>
+    </div>
+    <p>周二板块轮动延续<strong>“科技+周期进攻、防御板块失血”</strong>的主旋律：AI 硬件拉动科技（XLK +2.28%），基建与制造业景气带动工业（XLI +1.84%），国际油价飙涨近 5% 推升能源（XLE +1.40%）；而医疗保健（XLV -1.37%）、必需消费（XLP -0.76%）和地产（XLRE -0.30%）持续遭资金调出。</p>
+  </section>
+
+  <section id="sec-5">
+    <h2>5. 主题与风格表现</h2>
+    <div class="grid-3">
+      <div class="mini-card"><div class="k">半导体 SOXX / SMH</div><div class="v pos">+4.95% / +3.99%</div><p>SOXX 收 $144.86、SMH 收 $467.13，创近期最强单日涨幅，存储、定制芯片与算力龙头全面井喷。</p></div>
+      <div class="mini-card"><div class="k">等权标普 RSP</div><div class="v pos">+0.41%</div><p>收 $218.59，虽然实现翻红但仍明显落后市值加权 SPY（+0.84%），大盘科技权重占优格局未改。</p></div>
+      <div class="mini-card"><div class="k">小盘股 IWM / RUT</div><div class="v pos">+0.70% / +0.54%</div><p>IWM 收 $275.52，无惧 10Y 收益率重返 5% 关口，小盘风险偏好同步修复。</p></div>
+    </div>
+    <p>软件与网络安全板块表现显著分化：大数据龙头 PLTR 暴涨 <strong>+7.22%</strong> 收 $180.55，但网络安全股表现承压，CRWD 收跌 <strong>-0.96%</strong>、OKTA 收跌 <strong>-4.34%</strong>（盘后因 Q4 指引偏弱再挫 -8.81%）；软件主题 ETF（IGV）当日完整美股收盘数据暂无可靠统一来源。</p>
+  </section>
+
+  <section id="sec-6">
+    <h2>6. 市场宽度与参与度</h2>
+    <div class="grid-2">
+      <div class="mini-card"><div class="k">标普 500 涨跌家数</div><div class="v pos">微幅涨多跌少</div><p>据 <a href="https://cappnotes.substack.com/p/closing-look-tuesday-december-1-2026" target="_blank" rel="noopener">CappNotes</a> 收盘统计，标普上涨家数微弱多于下跌家数（较周一 187:313 修复），但准确比值与 20/50/100/200 日均线参与度终值暂无可靠数据。</p></div>
+      <div class="mini-card"><div class="k">恐慌指数 VIX 与量能</div><div class="v pos">19.26（-12.30%）</div><p>VIX 跌破 20 整数防线至 19.26，QQQ 成交 4,988 万股维持稳健放量，系统性避险需求显著降温。</p></div>
+    </div>
+    <p><strong>结构提示：</strong>SPY 当日收报 $739.05，已从周一的 200 日均线压制位（约 $733.34）上方实现向上脱离；QQQ 收报 $670.01，距离 200 日均线（约 $683.69）差距已收窄至约 2.0%。</p>
+  </section>
+
+  <section id="sec-7">
+    <h2>7. 技术面分析</h2>
+    <div class="grid-2">
+      <div class="mini-card"><div class="k">SPY（$739.05 · +0.84%）</div><p>放量突破并站稳 200 日均线（$733.34），收盘逼近 $740 关口。<strong>支撑：</strong>$733 / $728；<strong>压力：</strong>$742 / $750。</p></div>
+      <div class="mini-card"><div class="k">QQQ（$670.01 · +1.80%）</div><p>强势突破 $662 前高阻力并站上 $670，盘后 $668.60。<strong>支撑：</strong>$662 / $655；<strong>压力：</strong>$675 / $684（200 日均线）。</p></div>
+      <div class="mini-card"><div class="k">IWM（$275.52 · +0.70%）</div><p>突破 $275 平台压制，高位结构稳固。<strong>支撑：</strong>$272 / $268；<strong>压力：</strong>$278 / $282。</p></div>
+      <div class="mini-card"><div class="k">SMH（$467.13 · +3.99%）</div><p>跳空大涨创阶段新高 $469.38，盘后回踩 $463.20。<strong>支撑：</strong>$455 / $449；<strong>压力：</strong>$470 / $480。</p></div>
+    </div>
+    <p>技术面上，SPY 站稳 200 日均线与 VIX 跌破 20 形成双重积极信号，但 QQQ 在经历连续三日拉升后正逼近 $675–$684 密集阻力区，叠加盘后 MRVL/OKTA 回调，周三早盘需留意回踩确认。</p>
+  </section>
+
+  <section id="sec-8">
+    <h2>8. 重点个股新闻与异动（七巨头、AI 硬件、软件与电力）</h2>
+    <p><strong>科技七巨头整体走强、MSFT/AAPL 掉队：</strong><strong>NVDA（+2.80%）</strong>领涨七巨头收报 $156.67（盘中触及 $159.98），CEO 黄仁勋周二出席美国众议院三个委员会闭门质询并就芯片出口合规作证（<a href="https://casrai.org/news/huang-defends-nvidia-export-compliance-house-testimony-2026" target="_blank" rel="noopener">CASRAI</a>、<a href="https://www.timesofisrael.com/nvidias-jensen-huang-tells-house-panels-he-didnt-believe-mistress-was-a-spy/" target="_blank" rel="noopener">Times of Israel</a>），同日英伟达还宣布与 Cerebras 合作加速 Agentic 推理生态（<a href="https://investors.cerebras.ai/news-releases/news-release-details/cerebras-and-nvidia-collaborate-accelerate-agentic-inference" target="_blank" rel="noopener">Cerebras IR</a>）；<strong>TSLA（+2.59%）</strong>收 $424.46；<strong>META（+2.29%）</strong>收 $647.97；<strong>GOOGL（+1.63%）</strong>盘中突破 $301 收 $299.98；<strong>AMZN（+1.45%）</strong>收 $262.48；仅 <strong>AAPL（-0.79%）</strong>与 <strong>MSFT（-2.41%）</strong>收跌。</p>
+    <ul>
+      <li><strong>AI 硬件 / 半导体全面飙升：</strong><strong>MRVL</strong> 常规盘大涨 <strong>+6.03%</strong> 至 $153.67，但盘后因 Q3 业绩后获利了结与 $1,150 亿 Lumentum 交易审视回落 <strong>-5.31%</strong> 至 $145.51（<a href="https://www.investing.com/news/company-news/marvell-q3-fy2027-slides-ai-surge-drives-52-revenue-jump-shares-dip-93CH-5059954" target="_blank" rel="noopener">Investing.com</a>）；<strong>MU</strong> 继涨 <strong>+5.96%</strong> 至 $731.58（盘中摸高 $738.30，盘后 $723.00）；<strong>AVGO</strong> 大涨 <strong>+5.41%</strong> 至 $341.86（盘后 $339.00）。</li>
+      <li><strong>软件 / SaaS 冰火两重天：</strong><strong>PLTR</strong> 大涨 <strong>+7.22%</strong> 至 $180.55（盘后 $181.25）；网络安全股偏弱，<strong>CRWD</strong> 收跌 -0.96% 报 $232.97，<strong>OKTA</strong> 常规盘跌 -4.34% 后，盘后因 Q4 展望偏保守重挫 <strong>-8.81%</strong> 至 $188.60（<a href="https://stockanalysis.com/news/okta-q3-fy2027-earnings-guidance/" target="_blank" rel="noopener">StockAnalysis</a>）。</li>
+      <li><strong>AI 电力 / 液冷基础设施领跑全场：</strong>液冷龙头 <strong>Vertiv（VRT）</strong>暴涨 <strong>+7.94%</strong> 突破 $200 关口收报 $202.65；核电龙头 <strong>CEG</strong> 同步大涨 <strong>+5.73%</strong> 至 $253.43。</li>
+    </ul>
+  </section>
+
+  <section id="sec-9">
+    <h2>9. 财报日历与财报解读</h2>
+    <ul>
+      <li><strong>Marvell（MRVL）Q3 FY27 财报解读：</strong>营收创纪录达 <strong>$31.6 亿</strong>（同比 +52%、环比 +15%），数据中心业务同比猛增 <strong>+75%</strong>，Non-GAAP EPS 为 $1.11（小幅超预期 $1.10）。尽管基本面强劲，但常规盘提前抢跑 +6.03% 后叠加管理层重磅并购整合考量，股价盘后下挫 <strong>-5.31%</strong> 至 $145.51（<a href="https://www.stocktitan.net/articles/marvell-q3-fiscal-2027-earnings-data-center-sales-up-75-percent" target="_blank" rel="noopener">Stock Titan</a>、<a href="https://www.investing.com/news/company-news/marvell-q3-fy2027-slides-ai-surge-drives-52-revenue-jump-shares-dip-93CH-5059954" target="_blank" rel="noopener">Investing.com</a>）。</li>
+      <li><strong>Okta（OKTA）与 MongoDB（MDB）周二盘后：</strong>OKTA Q3 FY27 营收 $8.34 亿（+12% YoY）、EPS $1.04（预期 $0.93）、RPO 突破 $50 亿，但 Q4 指引偏谨慎引发盘后暴跌 <strong>-8.81%</strong> 至 $188.60（<a href="https://stockanalysis.com/news/okta-q3-fy2027-earnings-guidance/" target="_blank" rel="noopener">StockAnalysis</a>、<a href="https://www.investing.com/news/company-news/okta-q3-fy27-slides-revenue-beats-rpo-tops-5b-guidance-disappoints-93CH-5059996" target="_blank" rel="noopener">Investing.com</a>）；MDB Q3 营收与利润亦双双超出市场预期（<a href="https://www.zacks.com/stock/news/3038254/mongodb-mdb-q3-earnings-and-revenues-surpass-estimates" target="_blank" rel="noopener">Zacks</a>）。</li>
+      <li><strong>未来 1–2 日重磅财报日历：</strong>
+        <ul>
+          <li><strong>周三（12 月 2 日）盘后：</strong><strong>CRM</strong>（Salesforce）、<strong>SNOW</strong>（Snowflake）、<strong>ZS</strong>（Zscaler，此前宣布与 CRWD 达成 $439 亿全股票收购协议）。</li>
+          <li><strong>周四（12 月 3 日）：</strong><strong>DOCU</strong>（DocuSign）、<strong>DG</strong>、<strong>ULTA</strong>、<strong>KR</strong>。</li>
+        </ul>
+      </li>
+    </ul>
+  </section>
+
+  <section id="sec-10">
+    <h2>10. 机构观点与资金流</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>机构 / 市场线索</th><th>核心观点与动向</th><th>涉及资产</th><th>市场影响</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Charles Schwab</strong></td><td>关注美元走强（DXY ~104.38）与美债收益率突破 5% 对高估值资产的潜在估值折现压力</td><td>美债 / 美元 / 成长股</td><td>提示周三若利率续涨需防范高位获利回吐（<a href="https://www.schwab.com/learn/story/stock-market-update-open" target="_blank" rel="noopener">Charles Schwab</a>）</td></tr>
+          <tr><td><strong>Indeed Hiring Lab</strong></td><td>10 月 JOLTS 显示就业市场仍处于“低招聘（3.4%）、低裁员（1.0%）”稳态，但员工不满情绪积累</td><td>美股宏观与消费</td><td>支撑软着陆叙事，同时解释 Fed 维持高利率底气（<a href="https://hiringlab.indeed.com/2026/12/01/october-2026-jolts-report/" target="_blank" rel="noopener">Indeed Hiring Lab</a>）</td></tr>
+          <tr><td><strong>AI 算力资金流向</strong></td><td>常规盘资金大举涌入 VRT（+7.94%）、MU（+5.96%）、CEG（+5.73%）及 AVGO（+5.41%）</td><td>AI 基础设施链</td><td>验证机构仍优先配置算力硬件、存储与数据中心电力（<a href="https://cappnotes.substack.com/p/closing-look-tuesday-december-1-2026" target="_blank" rel="noopener">CappNotes</a>）</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="sec-11">
+    <h2>11. 板块轮动判断</h2>
+    <p><strong>当前定性：</strong><span class="pill pill-up">算力电力全面爆发</span> <span class="pill pill-mid">周期工业与能源共振</span> <span class="pill pill-dn">软件财报后分化承压</span></p>
+    <p>资金在 12 月首日加速向“硬资产+AI 基础设施”聚集：半导体（SMH +3.99%）、液冷电力（VRT/CEG）、工业（XLI +1.84%）与能源（XLE +1.40%）成为主要吸金方向；而传统防御（XLV -1.37%、XLP -0.76%）持续失血，软件应用则受 OKTA 盘后大跌拖累面临业绩兑现考验。</p>
+  </section>
+
+  <section id="sec-12">
+    <h2>12. 我的重点关注股观察</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>标的</th><th class="num">收盘价</th><th class="num">涨跌</th><th class="num">日内低点 / 高点</th><th>支撑 / 压力与催化</th><th>判断</th></tr></thead>
+        <tbody>
+          <tr><td><strong>VRT</strong></td><td class="num">$202.65</td><td class="num pos">+7.94%</td><td class="num">$189.06 / $203.26</td><td>放量冲破 $200 整数大关，盘后 $200.05；支撑 $195，压力 $210</td><td><span class="pill pill-up">继续强势</span></td></tr>
+          <tr><td><strong>PLTR</strong></td><td class="num">$180.55</td><td class="num pos">+7.22%</td><td class="num">$169.36 / $181.20</td><td>收复前日回调并站上 $180，盘后 $181.25；支撑 $172，压力 $188</td><td><span class="pill pill-up">继续强势</span></td></tr>
+          <tr><td><strong>MU</strong></td><td class="num">$731.58</td><td class="num pos">+5.96%</td><td class="num">$701.18 / $738.30</td><td>三连阳刷新阶段高点，盘后回吐至 $723.00；支撑 $700，压力 $745</td><td><span class="pill pill-mid">高位震荡</span></td></tr>
+          <tr><td><strong>CEG</strong></td><td class="num">$253.43</td><td class="num pos">+5.73%</td><td class="num">$241.94 / $253.68</td><td>放量突破 $248 箱体压力，盘后 $252.50；支撑 $245，压力 $262</td><td><span class="pill pill-up">继续强势</span></td></tr>
+          <tr><td><strong>AVGO</strong></td><td class="num">$341.86</td><td class="num pos">+5.41%</td><td class="num">$326.50 / $343.65</td><td>突破 $335 阻力，盘后微回至 $339.00；支撑 $330，压力 $350</td><td><span class="pill pill-up">继续强势</span></td></tr>
+          <tr><td><strong>MRVL</strong></td><td class="num">$153.67</td><td class="num pos">+6.03%</td><td class="num">$146.97 / $156.92</td><td><strong>盘后 -5.31% 至 $145.51</strong>（Q3 业绩超预期后获利回吐）；支撑 $142，压力 $153</td><td><span class="pill pill-warn">财报回踩</span></td></tr>
+          <tr><td><strong>NVDA</strong></td><td class="num">$156.67</td><td class="num pos">+2.80%</td><td class="num">$155.57 / $159.98</td><td>国会听证平稳落地+Cerebras 合作催化，盘后 $156.50；支撑 $152，压力 $160</td><td><span class="pill pill-up">继续强势</span></td></tr>
+          <tr><td><strong>TSLA</strong></td><td class="num">$424.46</td><td class="num pos">+2.59%</td><td class="num">$416.85 / $426.35</td><td>周四股东大会临近，逼近 $425 阻力；支撑 $414，压力 $435</td><td><span class="pill pill-up">继续强势</span></td></tr>
+          <tr><td><strong>META</strong></td><td class="num">$647.97</td><td class="num pos">+2.29%</td><td class="num">$636.66 / $648.92</td><td>突破 $645 压力录得四连阳，盘后 $647.20；支撑 $635，压力 $660</td><td><span class="pill pill-up">继续强势</span></td></tr>
+          <tr><td><strong>GOOGL</strong></td><td class="num">$299.98</td><td class="num pos">+1.63%</td><td class="num">$295.00 / $301.68</td><td>盘中站上 $300 后略回吐，盘后 $297.20；支撑 $292，压力 $305</td><td><span class="pill pill-mid">高位震荡</span></td></tr>
+          <tr><td><strong>AMZN</strong></td><td class="num">$262.48</td><td class="num pos">+1.45%</td><td class="num">$258.50 / $262.66</td><td>有效突破 $260 整数关口，盘后 $262.36；支撑 $257，压力 $268</td><td><span class="pill pill-up">继续强势</span></td></tr>
+          <tr><td><strong>AAPL</strong></td><td class="num">$351.19</td><td class="num neg">-0.79%</td><td class="num">$350.83 / $357.15</td><td>连续两日温和回踩 $350 关口，盘后 $352.25；支撑 $348，压力 $360</td><td><span class="pill pill-mid">回踩支撑</span></td></tr>
+          <tr><td><strong>CRWD</strong></td><td class="num">$232.97</td><td class="num neg">-0.96%</td><td class="num">$232.02 / $237.86</td><td>云安全 ARR 破 10 亿美元但股价随网安回调，盘后 $230.74；支撑 $228，压力 $240</td><td><span class="pill pill-warn">需要观察</span></td></tr>
+          <tr><td><strong>MSFT</strong></td><td class="num">$475.46</td><td class="num neg">-2.41%</td><td class="num">$473.60 / $487.02</td><td>放量跌破 $482 支撑并拖累道指，盘后 $476.49；支撑 $470，压力 $485</td><td><span class="pill pill-dn">弱势整理</span></td></tr>
+          <tr><td><strong>OKTA</strong></td><td class="num">$206.28</td><td class="num neg">-4.34%</td><td class="num">$202.30 / $212.50</td><td><strong>盘后重挫 -8.81% 至 $188.60</strong>（Q4 指引偏弱引发抛售）；支撑 $182，压力 $200</td><td><span class="pill pill-dn">业绩杀跌</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="sec-13">
+    <h2>13. 下一交易日观察清单（周三 12 月 2 日）</h2>
+    <p><strong>日程提醒：</strong>周三迎来芯片与软件盘后大考后的开盘消化，同时关注 10Y 美债 5.05% 与原油飙涨的持续性。</p>
+    <ul>
+      <li><strong>盘后财报开盘反应：</strong>观察 <strong>MRVL（-5.31%）</strong> 与 <strong>OKTA（-8.81%）</strong> 低开后能否在 $142/$182 获承接，以及是否向半导体（SMH/AVGO/MU）或软件板块（CRM/SNOW 财报前）扩散。</li>
+      <li><strong>周三盘后焦点财报：</strong><strong>Salesforce（CRM）</strong>、<strong>Snowflake（SNOW）</strong> 与 <strong>Zscaler（ZS）</strong> 放榜，直接检验企业级 AI 软件商业化变现能力。</li>
+      <li><strong>宏观与地缘追踪：</strong>紧盯 10 年期美债收益率能否回落至 5.00% 下方，以及霍尔木兹海峡水雷袭击后续进展对 WTI（$86.41）的二次冲击；本周五还将公布 11 月非农就业报告。</li>
+    </ul>
+  </section>
+
+  <section id="sec-14">
+    <h2>14. 风险提示与风险等级</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>风险维度</th><th>当前状态</th><th>风险等级</th></tr></thead>
+        <tbody>
+          <tr><td><strong>宏观利率与油价通胀</strong></td><td>10Y 美债突破 5.05%（9 月来最大单日涨幅），WTI 飙升 +4.87% 至 $86.41，12 月加息概率升至 96.4%</td><td><span class="pill pill-dn">高</span></td></tr>
+          <tr><td><strong>软件与芯片高预期回吐</strong></td><td>继周一 RBRK 后，周二盘后 OKTA（-8.81%）与 MRVL（-5.31%）再现业绩超预期后下跌</td><td><span class="pill pill-dn">高</span></td></tr>
+          <tr><td><strong>权重龙头分化</strong></td><td>MSFT 跌 -2.41% 跌破支撑，科技内部仅靠 AI 算力与电力撑盘</td><td><span class="pill pill-warn">中高</span></td></tr>
+          <tr><td><strong>技术面短线超买</strong></td><td>SMH 三连阳大涨后偏离均线，QQQ 逼近 $675–$684 压力带</td><td><span class="pill pill-mid">中</span></td></tr>
+          <tr><td><strong>波动率结构</strong></td><td>VIX 暴跌 -12.30% 至 19.26，系统性恐慌已明显退潮</td><td><span class="pill pill-up">低</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="sec-15">
+    <h2>15. 最终结论与明日最值得关注的 5 个信号</h2>
+    <div class="callout">当前市场阶段：AI 算力与电力主升修复 · VIX 跌破 20（进入 5% 美债利率与软件财报指引检验期）</div>
+    <p><strong>今日市场结论：</strong>周二美股展现出极强韧性，在 10Y 美债重返 5.05%、油价跳涨近 5% 的不利宏观背景下，半导体（SOXX +4.95%）与液冷电力（VRT +7.94%）带领标普 500 站上 7,404 点完成三连阳，VIX 跌破 20 确认短期避险情绪消退。但盘后 MRVL 与 OKTA 的回调再次提醒市场：当前处于“容错率极低”的财报验证期。</p>
+    <p><strong>中性操作倾向（非投资建议）：</strong>在 QQQ 逼近 200 日均线（$684）及周三盘后 CRM/SNOW 财报来临前，<strong>建议避免在三连阳后追高短线涨幅过大的芯片与液冷标的</strong>，可重点观察 MRVL 盘后回踩后的低吸承接力，同时防范高估值软件股财报前的隐含波动风险。</p>
+    <ol>
+      <li><strong>MRVL（$145.51）与 SMH（$463.20）周三早盘承接力</strong>：判断芯片板块是否仅是财报兑现换手，抑或引发获利盘扩散；</li>
+      <li><strong>10 年期美债收益率能否重回 5.00% 下方</strong>：若继续上冲 5.10%，将考验纳指高估值弹性；</li>
+      <li><strong>周三盘后 CRM / SNOW 财报与 AI 指引</strong>：决定软件板块能否摆脱 RBRK、OKTA 连续杀跌阴影；</li>
+      <li><strong>WTI 原油（$86.41）与中东航运局势</strong>：若油价进一步逼近 $90，将压制周五非农前的通胀预期；</li>
+      <li><strong>SPY 能否守住 $733–$735（200 日均线）突破成果</strong>：守稳则延续多头趋势，跌破则重回箱体震荡。</li>
+    </ol>
+  </section>
+</main>
+</body>
+</html>
