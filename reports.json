@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-02",
+    "title": "道指七连阳与宽度大修复，英伟达国会风波拖累芯片回调",
+    "url": "reports/2026-12-02.html",
+    "market": {
+      "QQQ": {
+        "date": "2026-12-02",
+        "close": 666.26,
+        "pct": -0.582,
+        "previousRawClose": 670.12,
+        "low": 662.01,
+        "high": 669.61,
+        "volume": 37265259
+      },
+      "SPY": {
+        "date": "2026-12-02",
+        "close": 738.86,
+        "pct": -0.026,
+        "previousRawClose": 739.05,
+        "low": 736.77,
+        "high": 741.3,
+        "volume": 6796882
+      },
+      "^VIX": {
+        "date": "2026-12-02",
+        "close": 18.38,
+        "pct": -4.569,
+        "previousRawClose": 19.26,
+        "low": 18.19,
+        "high": 19.93,
+        "volume": 0
+      }
+    }
+  },
+  {
     "date": "2026-12-01",
     "title": "芯片狂飙推升三连阳，10Y 美债破 5% 与高油价未能阻挡",
     "url": "reports/2026-12-01.html",
