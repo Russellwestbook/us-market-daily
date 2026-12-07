@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-04",
+    "title": "OpenAI 营收预警引爆 AI 重挫，非农意外负增长下的股债分化",
+    "url": "reports/2026-12-04.html",
+    "market": {
+      "QQQ": {
+        "date": "2026-12-04",
+        "close": 654.41,
+        "pct": -2.641,
+        "previousRawClose": 672.16,
+        "low": 652.0605,
+        "high": 663.93,
+        "volume": 53268555
+      },
+      "SPY": {
+        "date": "2026-12-04",
+        "close": 728.08,
+        "pct": -1.502,
+        "previousRawClose": 739.18,
+        "low": 725.68,
+        "high": 736.19,
+        "volume": 11316218
+      },
+      "^VIX": {
+        "date": "2026-12-04",
+        "close": 21.67,
+        "pct": 17.389,
+        "previousRawClose": 18.46,
+        "low": 18.98,
+        "high": 22.42,
+        "volume": 0
+      }
+    }
+  },
+  {
     "date": "2026-12-02",
     "title": "道指七连阳与宽度大修复，英伟达国会风波拖累芯片回调",
     "url": "reports/2026-12-02.html",
