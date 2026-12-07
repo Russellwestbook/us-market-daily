@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>美股收盘日报｜2026-12-04</title>
+<style>
+:root{
+  --paper:#fff4dd; --card:#fffdf7; --ink:#29231d; --muted:#716657;
+  --line:#e0d4bc; --accent:#c34420; --orange:#f1663e; --sun:#ffda64;
+  --mint:#d6edc5; --sky:#d4e9f9; --rose:#f5d4cf;
+  --positive:#22613b; --negative:#a52e2a;
+  --mono:"Cascadia Code","Consolas",ui-monospace,monospace;
+  --display:"Arial Rounded MT Bold","Trebuchet MS","Microsoft YaHei",system-ui,sans-serif;
+  font-family:"Segoe UI","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink); background:var(--paper); font-synthesis:none;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:86px}
+body{margin:0;line-height:1.75;-webkit-font-smoothing:antialiased;background:var(--paper);color:var(--ink)}
+main{max-width:1060px;margin:0 auto;padding:30px 34px 64px}
+a{color:var(--accent);text-underline-offset:4px;text-decoration-color:#e7a48c;overflow-wrap:anywhere}
+a:hover{text-decoration-color:var(--accent)}
+::selection{background:var(--sun);color:var(--ink)}
+.site-brand{display:inline-flex;align-items:baseline;gap:9px;color:var(--ink);font:900 28px/1.2 var(--display);letter-spacing:-.05em;text-decoration:none;margin-bottom:24px}
+.site-brand span{color:var(--accent)}
+header{position:relative;border-top:2px solid var(--ink);padding:34px 215px 30px 0;min-height:240px}
+.eyebrow{font:700 12px/1.6 var(--mono);letter-spacing:.06em;color:var(--muted)}
+h1{font:900 clamp(30px,4.2vw,48px)/1.25 var(--display);letter-spacing:-.04em;margin:14px 0 16px}
+h1 span{color:var(--accent)}
+.deck{font-size:17px;line-height:1.75;color:#5e5144;margin:0 0 14px}
+.meta{font-size:12px;line-height:1.8;color:var(--muted)}
+.date-card{position:absolute;right:6px;top:38px;width:165px;background:var(--card);border:2px solid var(--ink);border-radius:12px;box-shadow:5px 5px 0 var(--ink);text-align:center;transform:rotate(2deg);display:flex;flex-direction:column}
+.date-card:before,.date-card:after{content:"";position:absolute;top:-12px;width:10px;height:24px;border:2px solid var(--ink);border-radius:6px;background:var(--paper)}
+.date-card:before{left:23px}.date-card:after{right:23px}
+.date-card small{border-bottom:2px dashed var(--ink);border-radius:10px 10px 0 0;background:var(--sun);padding:16px 7px 9px;font:700 10px/1.4 var(--mono)}
+.date-card .calendar-year{font:600 12px var(--mono);letter-spacing:.12em;color:var(--muted);padding-top:12px}
+.date-card strong{font:900 46px/1.3 var(--display);letter-spacing:-.05em;font-variant-numeric:tabular-nums}
+.date-card .calendar-caption{font-size:11px;color:var(--muted);padding:0 5px 14px}
+main > section{background:var(--card);border:2px solid var(--ink);border-radius:14px;box-shadow:4px 4px 0 var(--ink);padding:24px 28px;margin:22px 0}
+h2{font:800 22px/1.35 var(--display);margin:0 0 14px;padding-bottom:10px;border-bottom:2px dashed var(--line);color:var(--ink)}
+h3{font:700 16px/1.4 var(--display);margin:18px 0 8px;color:var(--ink)}
+p{margin:0 0 12px;color:#3d342b}
+ul,ol{margin:8px 0 14px;padding-left:22px;color:#3d342b}
+li{margin-bottom:7px}
+.callout{background:#fff8e8;border:2px solid var(--ink);border-left:6px solid var(--accent);border-radius:10px;padding:14px 18px;margin:12px 0 16px;font-weight:600;color:var(--ink)}
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:14px 0}
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:14px 0}
+.mini-card{background:var(--paper);border:1.5px solid var(--ink);border-radius:10px;padding:12px 14px}
+.mini-card .k{font:700 12px var(--mono);color:var(--muted)}
+.mini-card .v{font:800 22px var(--mono);margin:4px 0}
+.table-wrap{width:100%;overflow-x:auto;margin:12px 0 16px}
+table{width:100%;border-collapse:collapse;font-size:14px;background:var(--card)}
+th{background:var(--sun);color:var(--ink);font:700 12px/1.4 var(--mono);text-align:left;padding:9px 10px;border:1.5px solid var(--ink);white-space:nowrap}
+td{padding:9px 10px;border:1.5px solid var(--line);vertical-align:top;color:#3d342b}
+tr:nth-child(even) td{background:#fffaf0}
+.num{text-align:right;font-family:var(--mono);white-space:nowrap}
+.pos{color:var(--positive);font-weight:700}
+.neg{color:var(--negative);font-weight:700}
+.pill{display:inline-block;padding:2px 8px;border-radius:999px;font:700 12px var(--mono);border:1.5px solid var(--ink);white-space:nowrap}
+.pill-up{background:var(--mint);color:var(--positive)}
+.pill-dn{background:var(--rose);color:var(--negative)}
+.pill-mid{background:var(--sky);color:var(--ink)}
+.pill-warn{background:var(--sun);color:var(--ink)}
+.chart{margin:16px 0;padding:14px;background:var(--paper);border:1.5px solid var(--ink);border-radius:12px;overflow-x:auto}
+.chart-title{font:700 15px/1.4 var(--display);margin:0 0 10px;color:var(--ink)}
+.chart-cap{font-size:12px;color:var(--muted);margin-top:8px}
+@media (max-width:780px){
+  main{padding:18px 16px 48px}
+  header{padding:24px 0 20px;min-height:auto}
+  .date-card{position:static;margin:16px 0 0;transform:none}
+  .grid-2,.grid-3{grid-template-columns:1fr}
+  main > section{padding:18px 16px}
+}
+</style>
+</head>
+<body>
+<main>
+  <a class="site-brand" href="../">QQQ<span>&amp;</span>SPY</a>
+  <header>
+    <p class="eyebrow">MARKET JOURNAL · 美股收盘日报 · 15 模块完整版（周末休市复盘最新交易日 12-04）</p>
+    <h1>OpenAI 营收预警<span>引爆 AI 重挫</span>，非农意外负增长下的“股债分化”</h1>
+    <p class="deck">美东周日休市，本期刊物复盘最近一个常规交易日——2026 年 12 月 4 日（周五）行情。受《华尔街日报》报道 OpenAI Q4 营收进度落后内部目标近 20% 冲击，英伟达（-7.81%）、博通（-7.89%）、AMD（-8.02%）、CoreWeave（-12.23%）集体暴跌，拖累半导体 ETF（SOXX -6.59%、SMH -6.05%）、QQQ（-2.64%）与标普 500（-1.50%）录得两周最差单日表现；但标普内部实际上涨家数多于下跌家数，等权标普 RSP（-0.07%）几乎收平，医疗（XLV +1.57%）、地产（XLRE +1.07%）与必选消费（XLP +1.00%）逆势领涨。盘前 11 月非农就业意外录得 -6,000 人（预期 +9.0 万），压低 10Y 美债收益率至 5.04%。</p>
+    <p class="meta">最新交易日：2026-12-04（美东常规盘 16:00 收盘）｜发布时间：2026-12-07 北京时间｜数据来源：Google Finance、AP News、BLS、Reuters、Trading Economics、Advisor Perspectives、ForkLog 等</p>
+    <div class="date-card">
+      <small>THE CLOSING EDITION</small>
+      <span class="calendar-year">2026</span>
+      <strong>12.04</strong>
+      <span class="calendar-caption">美东 · AI 杀估值</span>
+    </div>
+  </header>
+
+  <section id="sec-0">
+    <h2>0. 今日一句话总结与市场状态判断</h2>
+    <div class="callout">市场状态（复盘 12 月 4 日最新交易日）：典型的“AI 资本开支回报质疑引发权重深跌 + 非农爆冷压低长端利率托底宽基宽度”结构日——标普大跌 -1.50% 但指数内涨多跌少、RSP 仅微跌 -0.07%，VIX 飙升 +17.39% 至 21.67。</div>
+    <p>周五美股全周涨幅在最后一个交易日被 AI 算力与半导体抛售吞噬：<strong>纳斯达克综合指数</strong>重挫 <strong>-2.4%</strong>（-586.24 点）报 24,186.78 点，<strong>QQQ</strong> 下跌 <strong>-2.64%</strong> 报 $654.41；<strong>标普 500</strong> 下跌 <strong>-1.5%</strong>（-108.91 点）报 7,297.07 点；<strong>道琼斯工业指数</strong>下跌 <strong>-0.8%</strong>（-396.08 点）报 50,760.79 点；<strong>罗素 2000</strong> 仅微跌 <strong>-0.2%</strong> 报 2,772.90 点，全周仍录得 +0.8% 正收益（<a href="https://apnews.com/article/stocks-dow-nasdaq-wall-street-3bc4ddd96bd53fd0f3b81dafae86ad06" target="_blank" rel="noopener">AP News</a>）。</p>
+    <p>核心矛盾在于“AI 商业化变现速度”与“利率松动”的对撞：一方面，<a href="https://forklog.com/en/wsj-openai-misses-revenue-forecast-by-20/" target="_blank" rel="noopener">WSJ 报道 OpenAI 年化营收停滞在 500 亿美元、较 Q4 目标低近 20%</a> 引发全球 AI 链连锁抛售；另一方面，美国 11 月非农就业意外减少 <strong>-6,000 人</strong>（<a href="https://www.bls.gov/news.release/empsit.nr0.htm" target="_blank" rel="noopener">BLS</a>）缓解了市场对美联储下周加息 50 bps 及 2027 年多次激进加息的担忧，推动美债收益率回落并支撑住宅建筑商与防御板块走强。</p>
+  </section>
+
+  <section id="sec-1">
+    <h2>1. 大盘表现总览</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>指数 / ETF</th><th class="num">收盘点位</th><th class="num">涨跌幅</th><th class="num">日内低点 / 高点</th><th>技术与成交状态</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>S&amp;P 500 (.INX)</strong></td><td class="num">7,297.07</td><td class="num neg">-1.5%</td><td class="num">SPY $725.68 / $736.19</td><td>跌 108.91 点失守 7,300；SPY 收 $728.08（-1.50%），成交 1,132 万股，盘后 $723.64（<a href="https://apnews.com/article/stocks-dow-nasdaq-wall-street-3bc4ddd96bd53fd0f3b81dafae86ad06" target="_blank" rel="noopener">AP News</a>）</td></tr>
+          <tr><td><strong>Nasdaq Composite</strong></td><td class="num">24,186.78</td><td class="num neg">-2.4%</td><td class="num">AI 权重单边压制</td><td>跌 586.24 点但全周仍微涨 +0.2%（<a href="https://apnews.com/article/stocks-dow-nasdaq-wall-street-3bc4ddd96bd53fd0f3b81dafae86ad06" target="_blank" rel="noopener">AP News</a>）</td></tr>
+          <tr><td><strong>QQQ (Nasdaq 100 ETF)</strong></td><td class="num">$654.41</td><td class="num neg">-2.64%</td><td class="num">$652.06 / $663.93</td><td>放量成交 5,327 万股（较周四放大 34%），盘后继续回落至 $648.24（-0.94%）</td></tr>
+          <tr><td><strong>Dow Jones (.DJI)</strong></td><td class="num">50,760.79</td><td class="num neg">-0.8%</td><td class="num">受微软与英伟达拖累</td><td>跌 396.08 点回吐周中涨幅，全周微跌 -0.03%（<a href="https://apnews.com/article/stocks-dow-nasdaq-wall-street-3bc4ddd96bd53fd0f3b81dafae86ad06" target="_blank" rel="noopener">AP News</a>）</td></tr>
+          <tr><td><strong>Russell 2000 / IWM</strong></td><td class="num">2,772.90 / $275.80</td><td class="num neg">-0.2% / -0.33%</td><td class="num">$275.26 / $278.24</td><td>显著跑赢大盘科技权重，全周涨 +0.8%；IWM 成交 472 万股、盘后 $274.63</td></tr>
+          <tr><td><strong>RSP (等权标普 500)</strong></td><td class="num">$219.78</td><td class="num neg">-0.07%</td><td class="num">$219.36 / $221.56</td><td>跑赢市值加权 SPY 高达 +1.43 个百分点，成交 301 万股，全天多数时间维持红盘</td></tr>
+          <tr><td><strong>SOXX / SMH 半导体</strong></td><td class="num">$137.60 / $440.79</td><td class="num neg">-6.59% / -6.05%</td><td class="num">$136.39–$140.28 / $437.07–$448.00</td><td>恐慌放量抛售（SOXX 成交 4,626 万股、SMH 1,090 万股），盘后再跌约 -1.7%</td></tr>
+          <tr><td><strong>CBOE VIX</strong></td><td class="num">21.67</td><td class="num neg">+17.39%</td><td class="num">18.98 / 22.42</td><td>跳空高开重返 20 关口上方，尾盘收于日内高位附近反映周末避险对冲升温</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="chart">
+      <div class="chart-title">12 月 4 日盘中走势：RSP 与 IWM 全天坚挺抗跌，SMH 与 QQQ 跳空低开后低位承压</div>
+      <svg viewBox="0 0 700 360" width="100%" role="img" aria-label="2026-12-04美股主要指数与ETF盘中走势">
+        <line x1="66" y1="40" x2="546" y2="40" stroke="#e0d4bc" stroke-width="1"/>
+        <line x1="66" y1="76" x2="546" y2="76" stroke="#716657" stroke-width="1.4" stroke-dasharray="4,3"/>
+        <line x1="66" y1="148" x2="546" y2="148" stroke="#e0d4bc" stroke-width="1"/>
+        <line x1="66" y1="220" x2="546" y2="220" stroke="#e0d4bc" stroke-width="1"/>
+        <line x1="66" y1="292" x2="546" y2="292" stroke="#e0d4bc" stroke-width="1"/>
+        <text x="56" y="44" text-anchor="end" font-family="Consolas,monospace" font-size="12.5" fill="#716657">+1.0%</text>
+        <text x="56" y="80" text-anchor="end" font-family="Consolas,monospace" font-size="12.5" font-weight="700" fill="#29231d">0.0%</text>
+        <text x="56" y="152" text-anchor="end" font-family="Consolas,monospace" font-size="12.5" fill="#716657">-2.0%</text>
+        <text x="56" y="224" text-anchor="end" font-family="Consolas,monospace" font-size="12.5" fill="#716657">-4.0%</text>
+        <text x="56" y="296" text-anchor="end" font-family="Consolas,monospace" font-size="12.5" fill="#716657">-6.0%</text>
+        <text x="66" y="332" text-anchor="middle" font-family="Consolas,monospace" font-size="12.5" fill="#716657">09:35</text>
+        <text x="146" y="332" text-anchor="middle" font-family="Consolas,monospace" font-size="12.5" fill="#716657">10:30</text>
+        <text x="226" y="332" text-anchor="middle" font-family="Consolas,monospace" font-size="12.5" fill="#716657">11:45</text>
+        <text x="316" y="332" text-anchor="middle" font-family="Consolas,monospace" font-size="12.5" fill="#716657">13:20</text>
+        <text x="416" y="332" text-anchor="middle" font-family="Consolas,monospace" font-size="12.5" fill="#716657">14:35</text>
+        <text x="546" y="332" text-anchor="middle" font-family="Consolas,monospace" font-size="12.5" fill="#716657">16:00 ET</text>
+        <polyline fill="none" stroke="#22613b" stroke-width="2.3" points="66,57 146,59 226,66 316,75 416,78 500,82 546,79"/>
+        <polyline fill="none" stroke="#4d7ea8" stroke-width="2.1" points="66,63 146,82 226,73 316,78 416,82 500,88 546,88"/>
+        <polyline fill="none" stroke="#29231d" stroke-width="2.2" points="66,94 146,121 226,117 316,130 416,123 500,132 546,130"/>
+        <polyline fill="none" stroke="#f1663e" stroke-width="2.3" points="66,124 146,171 226,154 316,169 416,155 500,173 546,171"/>
+        <polyline fill="none" stroke="#c34420" stroke-width="2.6" points="66,258 146,311 226,267 316,275 416,251 500,291 546,294"/>
+        <circle cx="546" cy="79" r="3.2" fill="#22613b"/><text x="556" y="76" font-size="12.5" font-weight="700" fill="#22613b">RSP -0.07%</text>
+        <circle cx="546" cy="88" r="3" fill="#4d7ea8"/><text x="556" y="95" font-size="12.5" font-weight="700" fill="#4d7ea8">IWM -0.33%</text>
+        <circle cx="546" cy="130" r="3.1" fill="#29231d"/><text x="556" y="134" font-size="12.5" font-weight="700" fill="#29231d">SPY -1.50%</text>
+        <circle cx="546" cy="171" r="3.2" fill="#f1663e"/><text x="556" y="175" font-size="12.5" font-weight="700" fill="#f1663e">QQQ -2.64%</text>
+        <circle cx="546" cy="294" r="3.5" fill="#c34420"/><text x="556" y="298" font-size="12.5" font-weight="700" fill="#c34420">SMH -6.05%</text>
+      </svg>
+      <div class="chart-cap">单位：相对 12 月 3 日收盘涨跌幅（%）。数据来源：Google Finance 2026-12-04 盘中 5 分钟级快照（SOXX 收跌 -6.59%）。</div>
+    </div>
+  </section>
+
+  <section id="sec-2">
+    <h2>2. 盘中走势复盘与核心归因</h2>
+    <p>周五行情受亚欧盘与美东盘前双重消息冲击直接跳空低开：</p>
+    <ul>
+      <li><strong>隔夜亚洲市场先行崩跌传导：</strong>受《华尔街日报》披露 OpenAI Q4 营收增长停滞影响，软银集团在东京市场从早盘大涨 +15% 戏剧性跳水收跌 -7%，带动日经 225 跌 -2.7%、韩国 Kospi 暴跌 -5.0% 至 -5.2%，纳指期货盘前即下挫约 -1.8%（<a href="https://www.10tv.com/article/syndication/associatedpress/asian-shares-fall-after-us-stocks-zigzag-while-bitcoin-tumbles-past-a-2-year-low/616-4973da97-a516-4f92-b251-b1ad024334c1" target="_blank" rel="noopener">AP News</a>、<a href="https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off" target="_blank" rel="noopener">The Guardian</a>）。</li>
+      <li><strong>08:30 ET 非农爆冷带来利率缓冲：</strong>11 月非农意外减少 6,000 人且前两月合计下修 7.8 万人，令美债全线走强、收益率下行，成功稳住了顺周期、金融、住宅建筑与必选消费盘面，使得 RSP 在 10:45 ET 一度冲高至 +0.68%。</li>
+      <li><strong>午后至尾盘：AI 链抛压未消、防御资金坚守：</strong>半导体 ETF（SMH）盘中最低下探 -6.79%，尾盘随周末风险规避再次走弱；但医疗（XLV +1.57%）、地产（XLRE +1.07%）与消费必需品（XLP +1.00%）全天稳居红盘，形成鲜明的“指数大跌、个股多数上涨”结构。</li>
+    </ul>
+  </section>
+
+  <section id="sec-3">
+    <h2>3. 宏观环境（美债、Fed 预期、大宗汇率、当日重要经济数据）</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>宏观 / 跨资产指标</th><th class="num">最新报价 / 读数</th><th class="num">变动 / 预期</th><th>定价含义与权威来源</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>11 月非农就业 &amp; 失业率</strong></td><td class="num">-6,000 人 / 4.0%</td><td class="num neg">预期 +9.0 万 / 前值 4.1%</td><td>9–10 月累计下修 -7.8 万人，3 个月均值降至 4.7 万；但劳动参与率降至 61.8% 令失业率微降（<a href="https://www.bls.gov/news.release/empsit.nr0.htm" target="_blank" rel="noopener">BLS</a>、<a href="https://hiringlab.indeed.com/2026/12/04/november-2026-jobs-report/" target="_blank" rel="noopener">Indeed</a>）</td></tr>
+          <tr><td><strong>12 月密歇根大学消费者信心</strong></td><td class="num">55.7（初值）</td><td class="num pos">+8.2%（预期 53.4）</td><td>创 10 个月新高；1 年期通胀预期由 3.7% 降至 3.5%，5 年期由 3.3% 降至 3.2%（<a href="https://www.advisorperspectives.com/dshort/updates/2026/12/04/consumer-sentiment-university-michigan-december-2026-preliminary-report" target="_blank" rel="noopener">Advisor Perspectives</a>）</td></tr>
+          <tr><td><strong>2Y / 10Y / 30Y 美债收益率</strong></td><td class="num">4.81% / 5.04% / 5.39%</td><td class="num pos">-5 bps / -4 bps / -3 bps</td><td>非农爆冷压低收益率，TLT 与 IEF 走高，2s10s 利差维持约 +23 bps（<a href="https://whbl.com/2026/12/04/soft-november-jobs-report-complicates-fed-math/" target="_blank" rel="noopener">Reuters</a>、<a href="https://tw.tradingview.com/news/stocktwits:a4133b465094b:0-surprise-jobs-report-won-t-change-december-fed-rate-outlook-says-former-fed-vice-chair-roger-ferguson/" target="_blank" rel="noopener">TradingView</a>）</td></tr>
+          <tr><td><strong>Fed 加息预期（12 月 8–9 日）</strong></td><td class="num">25 bps 概率 ~88%</td><td class="num pos">较周初 ~94% 回落</td><td>50 bps 激进加息预期基本消退，2027 年进一步加息掉期定价下调约 8 bps（<a href="https://tradingeconomics.com/united-states/government-bond-yield" target="_blank" rel="noopener">Trading Economics</a>）</td></tr>
+          <tr><td><strong>美元指数 DXY</strong></td><td class="num">104.86</td><td class="num pos">-0.20%（盘前最高 105.16）</td><td>盘前创 2025 年 3 月以来 21 个月新高后，受非农疲软回吐部分涨幅（<a href="https://www.vantagemarkets.com/market-news/gold-price-slips-from-two-week-high-dollar-21-month-high-december-4-2026/" target="_blank" rel="noopener">Vantage</a>、<a href="https://whbl.com/2026/12/04/soft-november-jobs-report-complicates-fed-math/" target="_blank" rel="noopener">Reuters</a>）</td></tr>
+          <tr><td><strong>WTI / Brent 原油</strong></td><td class="num">$83.07 / $91.63</td><td class="num pos">-1.53% / -1.4%</td><td>连跌两日，美国原油库存与创纪录产量抵消中东霍尔木兹海峡水雷担忧（<a href="https://tradingeconomics.com/commodity/crude-oil" target="_blank" rel="noopener">Trading Economics</a>、<a href="https://www.10tv.com/article/syndication/associatedpress/asian-shares-fall-after-us-stocks-zigzag-while-bitcoin-tumbles-past-a-2-year-low/616-4973da97-a516-4f92-b251-b1ad024334c1" target="_blank" rel="noopener">AP News</a>）</td></tr>
+          <tr><td><strong>现货黄金</strong></td><td class="num">~$3,689.02</td><td class="num neg">-1.1%</td><td>周四飙涨后遇强美元压力温和获利回吐，全周仍维持小幅正收益（<a href="https://www.vantagemarkets.com/market-news/gold-price-slips-from-two-week-high-dollar-21-month-high-december-4-2026/" target="_blank" rel="noopener">Vantage</a>）</td></tr>
+          <tr><td><strong>比特币 BTC / 以太坊 ETH</strong></td><td class="num">$44,730.61 / $1,411.83</td><td class="num neg">延续重挫</td><td>NSA 后量子 AI 加密警报与 20 亿美元级爆仓余波未平，加密资产连续两日深跌（Google Finance）</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="sec-4">
+    <h2>4. 板块表现（标普 11 板块及强弱轮动）</h2>
+    <div class="chart">
+      <div class="chart-title">标普 500 十一大行业 ETF 涨跌幅排行（2026-12-04 收盘）</div>
+      <svg viewBox="0 0 700 350" width="100%" role="img" aria-label="2026-12-04标普11大板块ETF涨跌幅横向柱状图">
+        <line x1="350" y1="22" x2="350" y2="332" stroke="#29231d" stroke-width="1.5"/>
+        <text x="155" y="42" text-anchor="end" font-size="13" font-weight="700" fill="#29231d">医疗健康 XLV</text>
+        <rect x="350" y="28" width="94" height="19" rx="4" fill="#22613b"/><text x="452" y="42" font-family="Consolas,monospace" font-size="12.5" font-weight="700" fill="#22613b">+1.57%</text>
+        <text x="155" y="70" text-anchor="end" font-size="13" font-weight="700" fill="#29231d">房地产 XLRE</text>
+        <rect x="350" y="56" width="64" height="19" rx="4" fill="#22613b"/><text x="422" y="70" font-family="Consolas,monospace" font-size="12.5" font-weight="700" fill="#22613b">+1.07%</text>
+        <text x="155" y="98" text-anchor="end" font-size="13" font-weight="700" fill="#29231d">必选消费 XLP</text>
+        <rect x="350" y="84" width="60" height="19" rx="4" fill="#22613b"/><text x="418" y="98" font-family="Consolas,monospace" font-size="12.5" font-weight="700" fill="#22613b">+1.00%</text>
+        <text x="155" y="126" text-anchor="end" font-size="13" font-weight="700" fill="#29231d">原材料 XLB</text>
+        <rect x="350" y="112" width="45" height="19" rx="4" fill="#22613b"/><text x="403" y="126" font-family="Consolas,monospace" font-size="12.5" font-weight="700" fill="#22613b">+0.75%</text>
+        <text x="155" y="154" text-anchor="end" font-size="13" font-weight="700" fill="#29231d">能源 XLE</text>
+        <rect x="350" y="140" width="8" height="19" rx="3" fill="#22613b"/><text x="366" y="154" font-family="Consolas,monospace" font-size="12.5" font-weight="700" fill="#22613b">+0.13%</text>
+        <text x="155" y="182" text-anchor="end" font-size="13" font-weight="700" fill="#29231d">金融 XLF</text>
+        <rect x="334" y="168" width="16" height="19" rx="3" fill="#a52e2a"/><text x="326" y="182" text-anchor="end" font-family="Consolas,monospace" font-size="12.5" font-weight="700" fill="#a52e2a">-0.27%</text>
+        <text x="155" y="210" text-anchor="end" font-size="13" font-weight="700" fill="#29231d">公用事业 XLU</text>
+        <rect x="318" y="196" width="32" height="19" rx="4" fill="#a52e2a"/><text x="310" y="210" text-anchor="end" font-family="Consolas,monospace" font-size="12.5" font-weight="700" fill="#a52e2a">-0.54%</text>
+        <text x="155" y="238" text-anchor="end" font-size="13" font-weight="700" fill="#29231d">通信服务 XLC</text>
+        <rect x="317" y="224" width="33" height="19" rx="4" fill="#a52e2a"/><text x="309" y="238" text-anchor="end" font-family="Consolas,monospace" font-size="12.5" font-weight="700" fill="#a52e2a">-0.55%</text>
+        <text x="155" y="266" text-anchor="end" font-size="13" font-weight="700" fill="#29231d">可选消费 XLY</text>
+        <rect x="309" y="252" width="41" height="19" rx="4" fill="#a52e2a"/><text x="301" y="266" text-anchor="end" font-family="Consolas,monospace" font-size="12.5" font-weight="700" fill="#a52e2a">-0.68%</text>
+        <text x="155" y="294" text-anchor="end" font-size="13" font-weight="700" fill="#29231d">工业 XLI</text>
+        <rect x="292" y="280" width="58" height="19" rx="4" fill="#a52e2a"/><text x="284" y="294" text-anchor="end" font-family="Consolas,monospace" font-size="12.5" font-weight="700" fill="#a52e2a">-0.96%</text>
+        <text x="155" y="322" text-anchor="end" font-size="13" font-weight="700" fill="#29231d">科技 XLK</text>
+        <rect x="124" y="308" width="226" height="19" rx="4" fill="#a52e2a"/><text x="116" y="322" text-anchor="end" font-family="Consolas,monospace" font-size="12.5" font-weight="700" fill="#a52e2a">-3.76%</text>
+      </svg>
+      <div class="chart-cap">数据来源：Google Finance 2026-12-04 16:00 ET 收盘价。仅科技（XLK）独自深跌 -3.76%，防御与利率敏感板块（XLV、XLRE、XLP）全面收红。</div>
+    </div>
+  </section>
+
+  <section id="sec-5">
+    <h2>5. 主题与风格表现</h2>
+    <div class="grid-3">
+      <div class="mini-card">
+        <div class="k">半导体主题（大幅领跌）</div>
+        <div class="v neg">-6.05% / -6.59%</div>
+        <div>SMH 收 $440.79、SOXX 收 $137.60，彻底回吐周四涨幅并创近期新低</div>
+      </div>
+      <div class="mini-card">
+        <div class="k">等权与中小盘（抗跌韧性）</div>
+        <div class="v pos">-0.07% / -0.33%</div>
+        <div>RSP 跑赢 SPY 达 +1.43%，IWM 仅微跌 -0.33% 且全周收涨 +0.8%</div>
+      </div>
+      <div class="mini-card">
+        <div class="k">软件与网安（剧烈分化）</div>
+        <div class="v pos">S +19.98%</div>
+        <div>SentinelOne 财报飙升 +19.98%、SNOW 涨 +3.37%、PANW +1.02%，明显强于芯片</div>
+      </div>
+    </div>
+    <p>风格层面，“<strong>价值/防御/等权</strong>”全面碾压“<strong>AI 高动量成长</strong>”：除医疗、必选消费和地产外，受益于美债收益率回落的住宅建筑商同样走强，D.R. Horton 上涨 <strong>+1.7%</strong>、Lennar 上涨 <strong>+1.0%</strong>（<a href="https://www.10tv.com/article/syndication/associatedpress/asian-shares-fall-after-us-stocks-zigzag-while-bitcoin-tumbles-past-a-2-year-low/616-4973da97-a516-4f92-b251-b1ad024334c1" target="_blank" rel="noopener">AP News</a>）。</p>
+  </section>
+
+  <section id="sec-6">
+    <h2>6. 市场宽度与参与度</h2>
+    <p>今日最值得机构重视的反常信号在于<strong>“指数大跌、宽度偏正”</strong>：据 <a href="https://apnews.com/article/stocks-dow-nasdaq-wall-street-3bc4ddd96bd53fd0f3b81dafae86ad06" target="_blank" rel="noopener">AP News</a> 报道，尽管标普 500 指数收跌 -1.5%，但<strong>指数内部上涨股票数量多于下跌数量</strong>；同时等权标普 ETF（RSP）几乎平盘报收（-0.07%），与市值加权 SPY（-1.50%）拉开 143 个基点差距。这证明周五的抛压高度集中于少数超大盘 AI 算力权重股，而非系统性撤离美股。（注：盘后精确上涨/下跌家数与 20/50/200 日均线站上比例暂未公布，标为暂无可靠数据。）</p>
+  </section>
+
+  <section id="sec-7">
+    <h2>7. 技术面分析（SPY、QQQ、IWM、SMH 关键支撑压力）</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>标的</th><th class="num">今日收盘</th><th class="num">关键支撑位</th><th class="num">关键阻力位</th><th>短线技术形态</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>SPY</strong></td><td class="num">$728.08</td><td class="num">$725.7 / $720.0</td><td class="num">$736.2 / $741.3</td><td>跌破周四低点 $733.00 并测试 $725.7 支撑，盘后下探 $723.6，短线进入区间震荡下沿</td></tr>
+          <tr><td><strong>QQQ</strong></td><td class="num">$654.41</td><td class="num">$652.1 / $648.0</td><td class="num">$663.9 / $672.2</td><td>吞没周四涨幅并留出跳空缺口，盘后已触及 $648.24，下周初将考验 $648–$650 防线</td></tr>
+          <tr><td><strong>IWM</strong></td><td class="num">$275.80</td><td class="num">$273.6 / $270.0</td><td class="num">$278.2 / $280.0</td><td>全天在 $275.26–$278.24 窄幅整理，均线结构明显强于纳指与半导体</td></tr>
+          <tr><td><strong>SMH</strong></td><td class="num">$440.79</td><td class="num">$437.1 / $430.0</td><td class="num">$448.0 / $455.4</td><td>单日暴跌 -6.05% 跌穿前低 $449.3，盘后跌至 $433.3，短线技术面转弱</td></tr>
+          <tr><td><strong>VIX</strong></td><td class="num">21.67</td><td class="num">20.00 / 18.50</td><td class="num">22.42 / 24.00</td><td>跳空突破 20 关口并收于 21.67，若下周初无法回落至 20 下方则科技股波动仍高</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="sec-8">
+    <h2>8. 重点个股新闻与异动（Mag 7 + AI 链 + 软硬分化）</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>公司 (代码)</th><th class="num">收盘价</th><th class="num">涨跌幅</th><th class="num">盘后表现</th><th>日内核心驱动与点评</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>SentinelOne (S)</strong></td><td class="num">$31.89</td><td class="num pos">+19.98%</td><td class="num">$31.90 (+0.03%)</td><td>Q3 业绩全面超预期并上调全年展望，叠加 NSA 加密安全需求催化暴涨近 20%</td></tr>
+          <tr><td><strong>Snowflake (SNOW)</strong></td><td class="num">$293.19</td><td class="num pos">+3.37%</td><td class="num neg">$289.25 (-1.34%)</td><td>逆势反弹跑赢大盘科技股，市场认可其数据云独立变现逻辑</td></tr>
+          <tr><td><strong>Palo Alto Networks (PANW)</strong></td><td class="num">$466.61</td><td class="num pos">+1.02%</td><td class="num neg">$464.00 (-0.56%)</td><td>网络安全主线逆势走强，与 CRWD（-1.59%）形成对比</td></tr>
+          <tr><td><strong>Apple (AAPL)</strong></td><td class="num">$345.87</td><td class="num neg">-0.28%</td><td class="num neg">$344.89 (-0.28%)</td><td>Mag 7 中最抗跌，几乎平盘守稳 $345 上方</td></tr>
+          <tr><td><strong>Meta Platforms (META)</strong></td><td class="num">$625.70</td><td class="num neg">-0.29%</td><td class="num neg">$617.24 (-1.35%)</td><td>早盘一度大涨 +3.6% 至 $650.16，午后回吐涨幅微跌收盘</td></tr>
+          <tr><td><strong>Amazon (AMZN)</strong> / <strong>GOOGL</strong></td><td class="num">$254.52 / $285.39</td><td class="num neg">-1.65% / -2.17%</td><td class="num neg">-1.06% / -1.12%</td><td>跟随云与广告权重温和回落</td></tr>
+          <tr><td><strong>Tesla (TSLA)</strong> / <strong>Microsoft (MSFT)</strong></td><td class="num">$410.65 / $450.00</td><td class="num neg">-3.32% / -3.66%</td><td class="num neg">-1.31% / -0.66%</td><td>MSFT 作为 OpenAI 核心伙伴直接受 WSJ 营收报道拖累</td></tr>
+          <tr><td><strong>Micron (MU)</strong> / <strong>Marvell (MRVL)</strong></td><td class="num">$727.08 / $151.91</td><td class="num neg">-4.47% / -5.91%</td><td class="num neg">-2.14% / -2.83%</td><td>回吐周四涨幅，存储与高速光通信跟随板块回调</td></tr>
+          <tr><td><strong>CEG</strong> / <strong>Vertiv (VRT)</strong></td><td class="num">$248.05 / $191.54</td><td class="num neg">-5.86% / -6.83%</td><td class="num neg">-0.71% / -2.00%</td><td>AI 电力与数据中心温控基础设施随算力资本开支担忧同步下挫</td></tr>
+          <tr><td><strong>NVDA</strong> / <strong>AVGO</strong> / <strong>AMD</strong></td><td class="num">$138.81 / $317.18 / $451.14</td><td class="num neg">-7.81% / -7.89% / -8.02%</td><td class="num neg">-3.46% / -1.47% / -2.18%</td><td>英伟达叠加中国芯片流向审查与 OpenAI 营收担忧跌破 $140；博通、AMD 同步重挫近 8%</td></tr>
+          <tr><td><strong>CoreWeave (CRWV)</strong></td><td class="num">$47.94</td><td class="num neg">-12.23%</td><td class="num neg">$46.72 (-2.54%)</td><td>重资产算力租赁商对 AI 客户营收增速极为敏感，单日暴跌逾 12%</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="sec-9">
+    <h2>9. 财报日历与财报解读</h2>
+    <ul>
+      <li><strong>Kroger (KR +3.8%)：</strong>公布季度盈利与营收双双超预期并上调全年盈利指引，带动必选消费板块（XLP +1.00%）创 52 周新高（<a href="https://www.10tv.com/article/syndication/associatedpress/asian-shares-fall-after-us-stocks-zigzag-while-bitcoin-tumbles-past-a-2-year-low/616-4973da97-a516-4f92-b251-b1ad024334c1" target="_blank" rel="noopener">AP News</a>）。</li>
+      <li><strong>SentinelOne (S +19.98%)：</strong>Q3 财报全面 beat-and-raise，在 NSA 量子加密警报升温的背景下成为网安资金最猛烈的抱团方向。</li>
+      <li><strong>下周重点财报与事件前瞻（12 月 7 日–11 日）：</strong>财报季进入尾声，市场重心将由个股财报全面切换至<strong>12 月 8–9 日美联储 FOMC 议息会议</strong>以及 <strong>12 月 10 日美国 CPI 通胀数据</strong>。</li>
+    </ul>
+  </section>
+
+  <section id="sec-10">
+    <h2>10. 机构观点与资金流</h2>
+    <ul>
+      <li><strong>前美联储副主席 Roger Ferguson：</strong>11 月非农 -6,000 人属于“单月异常数据”，不会改变下周美联储行动方向，反而强化了“<strong>先加息 25 bps 并保持观望</strong>”而非激进加息 50 bps 的合理性（<a href="https://tw.tradingview.com/news/stocktwits:a4133b465094b:0-surprise-jobs-report-won-t-change-december-fed-rate-outlook-says-former-fed-vice-chair-roger-ferguson/" target="_blank" rel="noopener">TradingView</a>）。</li>
+      <li><strong>Natixis 首席美国经济学家 Christopher Hodge：</strong>指出 11 月就业疲软具有跨行业普遍性，虽未到拉响警报的程度，但已不容忽视；不过在美联储决策框架中，通胀仍是主导因素。</li>
+      <li><strong>IG 首席市场分析师 Chris Beauchamp：</strong>认为英伟达 CEO 黄仁勋国会听证余波叠加 OpenAI 营收放缓报道，使 AI 交易短期再度陷入“资本开支能否匹配商业回报”的信任危机（<a href="https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off" target="_blank" rel="noopener">The Guardian</a>）。</li>
+    </ul>
+  </section>
+
+  <section id="sec-11">
+    <h2>11. 板块轮动判断</h2>
+    <p>全周与周五盘面共同印证了一个核心轮动规律：<strong>当利率出现松动信号、而 AI 资本开支叙事遭遇逆风时，资金并未离开美股，而是迅速向“等权蓝筹、医疗健康、必选消费、房地产及高性价比中小盘”转移</strong>。罗素 2000 全周逆势上涨 +0.8%、而标普 500 全周微跌，说明“非科技板块的补涨与防御配置”正在成为 12 月前半月的主流对冲结构。</p>
+  </section>
+
+  <section id="sec-12">
+    <h2>12. 重点关注股观察（趋势、支撑压力与判断标签）</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>标的</th><th class="num">现价</th><th class="num">短线支撑 / 阻力</th><th>趋势与状态标签</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>NVDA</strong></td><td class="num">$138.81</td><td class="num">$133.5 / $145.0</td><td><span class="pill pill-dn">承压寻底</span> 盘后跌至 $134，消化监管与 OpenAI 情绪冲击</td></tr>
+          <tr><td><strong>AVGO</strong></td><td class="num">$317.18</td><td class="num">$310.0 / $328.9</td><td><span class="pill pill-dn">放量回撤</span> 定制 ASIC 跟随算力链急跌，留意 $310 关口</td></tr>
+          <tr><td><strong>MU</strong></td><td class="num">$727.08</td><td class="num">$705.6 / $743.4</td><td><span class="pill pill-warn">高位震荡</span> 前日大涨后回吐，基本面仍优于纯算力租借</td></tr>
+          <tr><td><strong>MSFT</strong></td><td class="num">$450.00</td><td class="num">$446.1 / $459.2</td><td><span class="pill pill-warn">弱势整固</span> 守住 $450 整数关，关注下周初能否止跌</td></tr>
+          <tr><td><strong>S (SentinelOne)</strong></td><td class="num">$31.89</td><td class="num">$29.2 / $32.3</td><td><span class="pill pill-up">强势突破</span> 业绩与量子网安双催化，创 52 周新高</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="sec-13">
+    <h2>13. 下一交易日（12 月 7 日周一）观察清单</h2>
+    <ul>
+      <li><strong>亚太与美股期货开盘情绪：</strong>观察软银、东京电子与韩股经历周五暴跌后，周一早盘是否出现情绪企稳或二次抛压；</li>
+      <li><strong>FOMC 静默期前市场再定价：</strong>周二（12 月 8 日）将迎来 3 年期/10 年期美债拍卖与 FOMC 会议开幕，关注 10Y 收益率能否守在 5.05% 下方；</li>
+      <li><strong>AI 算力链盘后跌幅消化：</strong>NVDA 盘后 $134.01、AMD $441.30、CRWV $46.72，观察周一常规盘低开后是否出现机构低吸买盘；</li>
+      <li><strong>加密资产止跌信号：</strong>BTC 跌至 $44,730 附近后，关注 MSTR、COIN 与 IBIT 能否停止拖累风险偏好。</li>
+    </ul>
+  </section>
+
+  <section id="sec-14">
+    <h2>14. 风险提示（各维度风险等级）</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>风险维度</th><th>当前触发信号与量化水平</th><th>风险等级</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>AI 商业化与资本开支质疑</strong></td><td>OpenAI Q4 营收落后目标 ~20%，引发 NVDA/AVGO/AMD 单日跌近 8%、CRWV 跌 12%</td><td><span class="pill pill-dn">高</span></td></tr>
+          <tr><td><strong>下周 FOMC 与 CPI 双重宏观考</strong></td><td>12 月 9 日议息（加息 25 bps 概率 88%）与 12 月 10 日 CPI 接踵而至</td><td><span class="pill pill-dn">高</span></td></tr>
+          <tr><td><strong>加密资产与科技流动性联动</strong></td><td>BTC 跌至 $44,730、ETH 跌至 $1,412，NSA 量子警报余波未消</td><td><span class="pill pill-warn">中高</span></td></tr>
+          <tr><td><strong>美国就业放缓与滞胀担忧</strong></td><td>11 月非农意外 -6,000 人且连续两月下修，若叠加油价高位易引发滞胀交易</td><td><span class="pill pill-warn">中</span></td></tr>
+          <tr><td><strong>市场宽度与防御轮动承接</strong></td><td>标普内涨多跌少，RSP 仅跌 -0.07%，XLV/XLRE/XLP 逆势走强对冲系统性风险</td><td><span class="pill pill-up">低</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="sec-15">
+    <h2>15. 最终结论与明日最值得关注的 5 个信号</h2>
+    <div class="callout">当前市场阶段：“AI 算力估值重估 + 非农爆冷缓和紧缩 + 防御等权接棒”的剧烈切换期——指数承压但结构并未崩坏</div>
+    <p><strong>市场结论：</strong>周五的暴跌表面上看十分吓人（纳指 -2.4%、SMH -6.05%），但剥离 AI 算力链后，标普 500 内部实际上涨家数多于下跌家数，RSP（-0.07%）与罗素 2000（-0.2%）均展现出极强韧性。非农就业意外负增长（-6,000 人）压低美债收益率并消除了 50 bps 激进加息风险，反而为下周的传统蓝筹与利率敏感板块提供了喘息窗口。</p>
+    <p><strong>中性观察倾向（非投资建议）：</strong>下周初在 FOMC 与 CPI 落地前，AI 芯片板块仍处于高波动寻底阶段，宜避免盲目抄底盘后仍在下探的算力标的，重点跟踪<strong>医疗/必选消费/等权宽基的轮动延续性</strong>以及 <strong>QQQ $648–$650 支撑位</strong>的承接反应。</p>
+    <ol>
+      <li><strong>QQQ $648–$652 区域与 NVDA $134 盘后低点</strong>：检验周一早盘 AI 抛压是否接近短期出清；</li>
+      <li><strong>VIX 能否从 21.67 回落至 20 下方</strong>：判断周末避险对冲是否逐步解除；</li>
+      <li><strong>10Y 美债 5.00%–5.05% 区间与 DXY 104.8</strong>：观察下周 FOMC 会议前的利率定价方向；</li>
+      <li><strong>RSP 与 XLV/XLP 的相对强弱</strong>：确认防御与等权轮动是否持续吸纳从科技流出的资金；</li>
+      <li><strong>BTC $44,000 支撑与网安股 S（$31.89）延续性</strong>：评估 NSA 量子加密警报对风险资产的后续外溢效应。</li>
+    </ol>
+  </section>
+</main>
+</body>
+</html>
